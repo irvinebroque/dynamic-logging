@@ -8,10 +8,16 @@
 	"main": "src/index.ts",
 	"compatibility_date": "2026-03-01",
 	"observability": {
-		"enabled": true
+		"enabled": true,
+		"head_sampling_rate": 1
 	},
 	"compatibility_flags": [
 		"nodejs_compat"
+	],
+	"worker_loaders": [
+		{
+			"binding": "LOADER"
+		}
 	]
 	/**
 	 * Smart Placement
